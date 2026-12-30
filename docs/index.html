@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Link do Achado</title>
+<meta name="description" content="Cole o link de um produto do Mercado Livre e receba um link pronto para comprar ou compartilhar.">
+<meta name="theme-color" content="#1b3a8c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><img src="icons/icon-192.png" alt="" width="32" height="32"><span>Link do Achado</span></header>
+<main>
+  <h1>Cole o link do produto e receba o seu pronto</h1>
+  <p class="intro">Funciona com produtos do Mercado Livre Brasil. Use o novo link para comprar ou para mandar a alguém.</p>
+
+  <form id="form" novalidate>
+    <label for="entrada">Link do produto</label>
+    <div class="campo">
+      <input id="entrada" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://www.mercadolivre.com.br/..." aria-describedby="erro">
+      <button type="button" id="colar" class="leve">Colar</button>
+    </div>
+    <p id="erro" class="erro" role="alert"></p>
+    <button type="submit" class="forte">Gerar link</button>
+  </form>
+
+  <section id="resultado" hidden aria-labelledby="titulo-resultado">
+    <h2 id="titulo-resultado" tabindex="-1">Seu link está pronto</h2>
+    <p id="link" class="link"></p>
+    <div class="acoes">
+      <button type="button" id="copiar" class="forte">Copiar link</button>
+      <a id="abrir" class="leve" target="_blank" rel="noopener sponsored">Abrir no Mercado Livre</a>
+      <button type="button" id="compartilhar" class="leve" hidden>Compartilhar</button>
+    </div>
+    <p class="nota">Publicidade: este é um link de afiliado. Se houver compra, o dono deste site pode ganhar comissão.</p>
+  </section>
+
+  <aside>
+    <h2>Como este site ganha dinheiro</h2>
+    <p>O link gerado leva ao mesmo produto, com a identificação de afiliado do dono deste site. Se alguém comprar por ele, o dono pode receber uma comissão do Mercado Livre ou do vendedor. Quem gera o link não recebe comissão.</p>
+    <p>A compra é feita no site do Mercado Livre. O link que você cola é convertido no seu próprio aparelho, e este site não o guarda.</p>
+  </aside>
+</main>
+<footer>Site independente, sem vínculo oficial com o Mercado Livre.</footer>
+<script src="config.js"></script>
+<script src="conversor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
