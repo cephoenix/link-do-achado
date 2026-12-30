@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Link do Achado</title>
 <meta name="description" content="Cole o link de um produto do Mercado Livre e receba um link pronto para comprar ou compartilhar.">
-<meta name="theme-color" content="#1b3a8c">
+<meta name="theme-color" content="#ffe100">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<header><img src="icons/icon-192.png" alt="" width="32" height="32"><span>Link do Achado</span></header>
-<main>
+<header class="topo"><div class="faixa">
+  <div class="marca"><img src="icons/icon-192.png" alt="" width="32" height="32"><span>Link do Achado</span></div>
   <h1>Cole o link do produto e receba o seu pronto</h1>
   <p class="intro">Funciona com produtos do Mercado Livre Brasil. Use o novo link para comprar ou para mandar a alguém.</p>
 
@@ -26,6 +26,8 @@
     <p id="erro" class="erro" role="alert"></p>
     <button type="submit" class="forte">Gerar link</button>
   </form>
+</div></header>
+<main class="faixa">
 
   <section id="resultado" hidden aria-labelledby="titulo-resultado">
     <h2 id="titulo-resultado" tabindex="-1">Seu link está pronto</h2>
@@ -44,7 +46,7 @@
     <p>A compra é feita no site do Mercado Livre. O link que você cola é convertido no seu próprio aparelho, e este site não o guarda.</p>
   </aside>
 </main>
-<footer>Site independente, sem vínculo oficial com o Mercado Livre.</footer>
+<footer class="faixa">Site independente, sem vínculo oficial com o Mercado Livre.</footer>
 <script src="config.js"></script>
 <script src="conversor.js"></script>
 <script src="app.js"></script>
