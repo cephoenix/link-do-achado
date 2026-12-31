@@ -3,7 +3,7 @@ var CACHE = "link-do-achado";
 self.addEventListener("install", function (e) {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(function (c) {
-    return c.addAll(["./", "estilo.css", "config.js", "conversor.js", "app.js", "manifest.webmanifest", "icons/icon-192.png"]);
+    return c.addAll(["./", "estilo.css", "config.js", "conversor.js", "app.js", "instalar.js", "manifest.webmanifest", "icons/icon-192.png"]);
   }));
 });
 self.addEventListener("activate", function (e) { e.waitUntil(self.clients.claim()); });
